@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KC HUB — Personal Details</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =====================================================
+     FIXED NAVBAR (same structure as index.html so the
+     header looks and behaves identically across pages)
+===================================================== -->
+<header class="navbar navbar-static" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">X</span>
+      <span class="logo-text">KC HUB</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#home" class="nav-link">Home</a>
+      <a href="index.html#about" class="nav-link">About</a>
+      <a href="index.html#programs" class="nav-link">Programs</a>
+      <a href="index.html#why" class="nav-link">Why Choose Us</a>
+      <a href="index.html#testimonials" class="nav-link">Testimonials</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="nav-overlay" id="navOverlay"></div>
+
+<!-- =====================================================
+     APPLICATION PAGE — STEP 1: PERSONAL INFORMATION
+===================================================== -->
+<main class="application-page">
+  <div class="application-inner">
+
+    <div class="application-header">
+      <h1>Internship Application</h1>
+      <p>Gain hands-on experience, work on real projects, and learn from industry professionals.</p>
+    </div>
+
+    <!-- Step indicator: step 1 active, step 2 upcoming -->
+    <div class="stepper">
+      <div class="step-item">
+        <span class="step step-active">1</span>
+        <span class="step-label">Personal Details</span>
+      </div>
+      <span class="step-line"></span>
+      <div class="step-item">
+        <span class="step">2</span>
+        <span class="step-label">Educational Details</span>
+      </div>
+    </div>
+
+    <div class="application-card">
+      <h2 class="form-title">Personal Information</h2>
+      <p class="form-note">All fields are required</p>
+
+      <!-- form id used by script.js for optional validation before advancing -->
+      <form id="personalForm" class="details-form">
+        <div class="form-row">
+          <div class="field">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" placeholder="Enter your first name" required>
+          </div>
+          <div class="field">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" placeholder="Enter your last name" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email address" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field field-select">
+            <label for="gender">Gender</label>
+            <select id="gender" required>
+              <option value="" disabled selected hidden>Select gender</option>
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+              <option value="other">Other</option>
+              <option value="prefer-not">Prefer not to say</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="address">Address</label>
+            <input type="text" id="address" placeholder="Enter your address" required>
+          </div>
+        </div>
+
+        <div class="application-actions application-actions-end">
+          <!-- id="nextBtn" is handled by script.js -->
+          <button type="button" id="nextBtn" class="btn btn-primary btn-block">Next</button>
+        </div>
+      </form>
+    </div>
+
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

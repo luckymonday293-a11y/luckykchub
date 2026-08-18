@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KC HUB — Educational Details</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =====================================================
+     FIXED NAVBAR (identical structure to the other pages)
+===================================================== -->
+<header class="navbar navbar-static" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">X</span>
+      <span class="logo-text">KC HUB</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#home" class="nav-link">Home</a>
+      <a href="index.html#about" class="nav-link">About</a>
+      <a href="index.html#programs" class="nav-link">Programs</a>
+      <a href="index.html#why" class="nav-link">Why Choose Us</a>
+      <a href="index.html#testimonials" class="nav-link">Testimonials</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="nav-overlay" id="navOverlay"></div>
+
+<!-- =====================================================
+     APPLICATION PAGE — STEP 2: EDUCATIONAL DETAILS
+===================================================== -->
+<main class="application-page">
+  <div class="application-inner">
+
+    <div class="application-header">
+      <h1>Internship Application</h1>
+      <p>Tell us about your academic background so we can match you to the right track.</p>
+    </div>
+
+    <!-- Step indicator: step 1 complete, step 2 active -->
+    <div class="stepper">
+      <div class="step-item">
+        <span class="step step-done">1</span>
+        <span class="step-label">Personal Details</span>
+      </div>
+      <span class="step-line"></span>
+      <div class="step-item">
+        <span class="step step-active">2</span>
+        <span class="step-label">Educational Details</span>
+      </div>
+    </div>
+
+    <div class="application-card">
+      <h2 class="form-title">Educational Details</h2>
+      <p class="form-note">All fields are required</p>
+
+      <!-- form id used by script.js for optional validation before showing the success popup -->
+      <form id="educationalForm" class="details-form">
+        <div class="form-row">
+          <div class="field">
+            <label for="schoolName">School Name</label>
+            <input type="text" id="schoolName" placeholder="Enter your school name" required>
+          </div>
+          <div class="field">
+            <label for="department">Department</label>
+            <input type="text" id="department" placeholder="Enter your department" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="course">Course of Study</label>
+            <input type="text" id="course" placeholder="Enter your course of study" required>
+          </div>
+          <div class="field">
+            <label for="matricNo">Matric Number</label>
+            <input type="text" id="matricNo" placeholder="Enter your matric number" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field field-select">
+            <label for="programmingExperience">Programming Experience</label>
+            <select id="programmingExperience" required>
+              <option value="" disabled selected hidden>Select experience level</option>
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="advanced">Advanced</option>
+            </select>
+          </div>
+          <div class="field field-select">
+            <label for="track">Internship Track</label>
+            <select id="track" required>
+              <option value="" disabled selected hidden>Select desired track</option>
+              <option value="frontend">Frontend Development</option>
+              <option value="backend">Backend Development</option>
+              <option value="design">UI/UX Design</option>
+              <option value="data">Data &amp; Analytics</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row form-row-single">
+          <div class="field">
+            <label for="applicationLetter">Upload Application Letter</label>
+            <input type="file" id="applicationLetter" accept=".pdf,.doc,.docx" required>
+          </div>
+        </div>
+
+        <div class="application-actions">
+          <!-- id="prevBtn" and id="submitBtn" are handled by script.js -->
+            <a href="index2.html" class="btn btn-outline">Previous</a>
+         
+          <button type="button" id="submitBtn" class="btn btn-primary">Submit Application</button>
+        </div>
+      </form>
+    </div>
+
+  </div>
+</main>
+
+<!-- =====================================================
+     SUCCESS MODAL
+     Hidden by default (no "show" class). script.js adds
+     the "show" class when #submitBtn is clicked, which
+     triggers the CSS fade/scale-in animation.
+===================================================== -->
+<div class="modal-overlay" id="successModal">
+  <div class="modal-card">
+
+    <!-- Animated checkmark -->
+    <div class="modal-check">
+      <svg viewBox="0 0 52 52" width="56" height="56">
+        <circle class="modal-check-circle" cx="26" cy="26" r="24" fill="none"/>
+        <path class="modal-check-mark" fill="none" d="M14 27l7 7 17-17"/>
+      </svg>
+    </div>
+
+    <h2 class="modal-title">Application Submitted Successfully</h2>
+
+    <p class="modal-text">
+      Thank you for applying to KC HUB.<br>
+      Our team will contact you shortly.
+    </p>
+
+    <button type="button" class="btn btn-primary modal-btn" id="backHomeBtn">
+      Back to Home
+    </button>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

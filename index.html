@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KC HUB — Learn. Build. Grow.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =====================================================
+     FIXED NAVBAR
+     Stays visible on scroll via position:fixed in CSS.
+     Each link has a data-section attribute used by
+     script.js to highlight the active link while scrolling.
+===================================================== -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index2.html" class="logo">
+      <span class="logo-mark">X</span>
+      <span class="logo-text">KC HUB</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-section="home">Home</a>
+      <a href="#about" class="nav-link" data-section="about">About</a>
+      <a href="#programs" class="nav-link" data-section="programs">Programs</a>
+      <a href="#why" class="nav-link" data-section="why">Why Choose Us</a>
+      <a href="#testimonials" class="nav-link" data-section="testimonials">Testimonials</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+      <a href="index2.html" class="btn btn-primary apply-btn nav-cta-desktop">Apply Now</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="nav-overlay" id="navOverlay"></div>
+
+<!-- =====================================================
+     HERO SECTION
+===================================================== -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <span class="eyebrow">Welcome to KC HUB</span>
+      <h1>Learn In-Demand Tech Skills. Build Real Projects. Launch Your Career.</h1>
+      <p>KC HUB equips young people with digital skills, mentorship, and real-world experience to thrive in today's creative economy.</p>
+
+      <div class="hero-actions">
+        <a href="index2.html" class="btn btn-primary apply-btn">Apply N0w</a>
+        <a href="#programs" class="btn btn-outline">Explore Programs</a>
+      </div>
+    </div>
+     <div class="image" id="image"> 
+      <img src="images.jpg" alt="background">
+    </div>
+   
+    
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     ABOUT — MISSION / VISION / IMPACT
+===================================================== -->
+<section class="section about" id="about">
+  <div class="section-inner">
+    <span class="eyebrow eyebrow-center">About Us</span>
+    <h2 class="section-title">Mission, Vision &amp; Impact</h2>
+    <p class="section-subtitle">
+      KC HUB equips young people with digital skills, mentorship, and resources to build successful careers in the creative economy.
+    </p>
+
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="about-icon">🎯</div>
+        <h3>Our Mission</h3>
+        <p>Empowering individuals with skills, knowledge, and opportunities to turn ideas into impactful solutions.</p>
+      </div>
+
+      <div class="about-card">
+        <div class="about-icon">🚀</div>
+        <h3>Our Vision</h3>
+        <p>Building a future where young creatives and innovators have the skills, resources, and community to succeed.</p>
+      </div>
+
+      <div class="about-card">
+        <div class="about-icon">🌍</div>
+        <h3>Our Impact</h3>
+        <p>Empowering learners, growing talents, and building a community of skilled digital creators.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     PROGRAMS
+===================================================== -->
+<section class="section programs" id="programs">
+  <div class="section-inner">
+    <span class="eyebrow eyebrow-center">What We Offer</span>
+    <h2 class="section-title">Our Programs</h2>
+    <p class="section-subtitle">
+      Explore practical training programs designed to equip you with the skills, experience, and confidence needed to succeed in the digital world.
+    </p>
+
+    <div class="programs-grid">
+      <div class="program-card">
+        <div class="program-icon">💼</div>
+        <h3>Internship Program</h3>
+        <p>Gain hands-on experience working on real projects alongside industry professionals.</p>
+        <a href="index2.html" class="btn btn-outline register-btn">Register</a>
+        
+      </div>
+
+      <div class="program-card">
+        <div class="program-icon">📚</div>
+        <h3>Training Program</h3>
+        <p>Structured, skills-based courses covering design, development, and digital tools.</p>
+        <a href="index2.html" class="btn btn-outline register-btn">Register</a>
+      </div>
+
+      <div class="program-card">
+        <div class="program-icon">🤝</div>
+        <h3>Mentorship Program</h3>
+        <p>Get paired with experienced mentors who guide your growth every step of the way.</p>
+        <a href="index2.html" class="btn btn-outline register-btn">Register</a>
+      </div>
+
+      <div class="program-card">
+        <div class="program-icon">🌐</div>
+        <h3>Community Program</h3>
+        <p>Join a thriving network of creatives, developers, and innovators building together.</p>
+        <a href="index2.html" class="btn btn-outline register-btn">Register</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     WHY CHOOSE US
+===================================================== -->
+<section class="section why" id="why">
+  <div class="section-inner">
+    <span class="eyebrow eyebrow-center">Why KC HUB</span>
+    <h2 class="section-title">Why Choose Us</h2>
+    <p class="section-subtitle">
+      We provide a supportive learning environment where creativity, technology, and innovation come together to help you build valuable skills.
+    </p>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">⚡</div>
+        <h3>Practical Learning</h3>
+        <p>Gain hands-on experience through real projects and industry-focused training.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon">🧑‍🏫</div>
+        <h3>Expert Mentorship</h3>
+        <p>Connect with like-minded creatives, developers, innovators, and designers.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon">🤝</div>
+        <h3>Community &amp; Collaboration</h3>
+        <p>Learn from experienced professionals who guide and support your growth.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon">📈</div>
+        <h3>Career Opportunities</h3>
+        <p>Build skills and confidence to access new career and business opportunities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     TESTIMONIALS
+     Desktop: 2 columns (2 cards per row).
+     Mobile: 1 column (1 card per row) — see styles.css.
+===================================================== -->
+<section class="section testimonials" id="testimonials">
+  <div class="section-inner">
+    <span class="eyebrow eyebrow-center">Testimonials</span>
+    <h2 class="section-title">What Our Students Say</h2>
+    <p class="section-subtitle">
+      Hear from learners and creatives who have gained skills, experience, and opportunities through KC HUB.
+    </p>
+
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+         <img class="testimonial-avatar" src="IMG-20250907-WA0039 - Copy.jpg" alt="Aisha"> 
+    
+        <span class="testimonial-avatar"></span>
+        <h4>Aisha Bello</h4>
+        <span class="testimonial-role">UI/UX Design Student</span>
+        <p>"The practical training helped me improve my skills and understand how to solve real-world problems using technology."</p>
+      </div>
+
+      <div class="testimonial-card">
+        <img class="testimonial-avatar" src="IMG-20251028-WA0000.jpg" alt="Aisha"> 
+    
+        <span class="testimonial-avatar "></span>
+        <h4>Lucky Weng</h4>
+        <span class="testimonial-role">Frontend Development Student</span>
+        <p>"KC HUB gave me the skills and confidence to start building real projects. The mentorship made my learning journey easier."</p>
+      </div>
+
+      <div class="testimonial-card">
+        <img class="testimonial-avatar" src="IMG-20251103-WA0038(1) - Copy.jpg" alt="Aisha"> 
+        <span class="testimonial-avatar"></span>
+        <h4>Jenny Okoro</h4>
+        <span class="testimonial-role">UI/UX Design Student</span>
+        <p>"KC HUB gave me the skills and confidence to start building real digital projects. The community made everything easier."</p>
+      </div>
+
+      <div class="testimonial-card">
+        <img class="testimonial-avatar" src="6b57376f8471490a8369e5ab86f97110.jpg" alt="Aisha"> 
+        <span class="testimonial-avatar"></span>
+        <h4>Moses Danladi</h4>
+        <span class="testimonial-role">Digital Skills Student</span>
+        <p>"The practical training helped me improve my skills and understand how to solve real-world problems using technology."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     CONTACT US — directly above the footer
+===================================================== -->
+<section class="section contact" id="contact">
+  <div class="section-inner">
+    <span class="eyebrow eyebrow-center">Get In Touch</span>
+    <h2 class="section-title">Contact Us</h2>
+    <p class="section-subtitle">
+      Ready to start your tech journey? Reach out to our team today.
+    </p>
+
+    <div class="contact-grid">
+
+      <!-- LEFT: Contact Info -->
+      <div class="contact-info">
+        <div class="contact-info-card">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22">
+              <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M4 6.5l8 6.5 8-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <div>
+            <h4>Email</h4>
+            <p>hello@kchub.com</p>
+          </div>
+        </div>
+
+        <div class="contact-info-card">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22">
+              <path d="M6 3h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 6.2 2 2 0 0 1 6 3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <div>
+            <h4>Phone</h4>
+            <p>+234 800 123 4567</p>
+          </div>
+        </div>
+
+        <div class="contact-info-card">
+          <span class="contact-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22">
+              <path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+          </span>
+          <div>
+            <h4>Location</h4>
+            <p>Jos, Nigeria</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Contact Form -->
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="contact-field">
+          <label for="contactName">Name</label>
+          <input type="text" id="contactName" placeholder="Enter your full name">
+        </div>
+
+        <div class="contact-field">
+          <label for="contactEmail">Email</label>
+          <input type="email" id="contactEmail" placeholder="Enter your email address">
+        </div>
+
+        <div class="contact-field">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" rows="5" placeholder="Tell us how we can help"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     FOOTER — 4 columns
+===================================================== -->
+<footer class="footer">
+  <div class="footer-inner">
+
+    <!-- Column 1: Logo + description + socials -->
+    <div class="footer-col footer-brand">
+      <a href="index.html" class="logo logo-light">
+        <span class="logo-mark logo-mark-light">X</span>
+        <span class="logo-text">KC HUB</span>
+      </a>
+      <p>Empowering young people with the skills, knowledge, and opportunities needed to thrive in the digital economy.</p>
+
+      <div class="socials">
+        <a href="#" aria-label="Facebook" class="social-icon">
+          <span class="social-mark">f</span>
+        </a>
+        <a href="#" aria-label="Instagram" class="social-icon">
+          <span class="social-mark">◎</span>
+        </a>
+        <a href="#" aria-label="Twitter / X" class="social-icon">
+          <span class="social-mark">X</span>
+        </a>
+        <a href="#" aria-label="LinkedIn" class="social-icon">
+          <span class="social-mark">in</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Column 2: Quick Links -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#why">Why Choose Us</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+
+    <!-- Column 3: Programs -->
+    <div class="footer-col">
+      <h4>Programs</h4>
+      <a href="#programs">Internship Program</a>
+      <a href="#programs">Training Program</a>
+      <a href="#programs">Mentorship Program</a>
+      <a href="#programs">Community Program</a>
+    </div>
+
+    <!-- Column 4: Contact Info -->
+    <div class="footer-col">
+      <h4>Contact Info</h4>
+      <p class="footer-contact-item">hello@kchub.com</p>
+      <p class="footer-contact-item">+234 800 123 4567</p>
+      <p class="footer-contact-item">Abuja, Nigeria</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    Copyright © 2025 KC HUB. All rights reserved.
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
